@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StreamFlix – Films & Séries</title>
+    <meta name="description"
+        content="Regardez les meilleurs films et séries. Tendances, recommandations et nouveautés sur StreamFlix." />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+    <link rel="canonical" href="https://example.com/" />
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <a href="/" class="logo">
+                <img src="images/logo.png" alt="StreamFlix" width="120" height="40" />
+            </a>
+        </div>
+
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/" aria-current="page">Accueil</a></li>
+                <li><a href="#tendances">Films</a></li>
+                <li><a href="#recommandes">Séries</a></li>
+                <li><a href="#ma-liste">Ma Liste</a></li>
+            </ul>
+        </nav>
+
+        <section class="user-area">
+            <form action="/recherche" method="get" role="search">
+                <label for="q">Rechercher</label>
+                <input id="q" name="q" type="search" placeholder="Titre, genre..." required />
+                <button type="submit">OK</button>
+            </form>
+
+            <details>
+                <summary aria-haspopup="menu">Profil</summary>
+                <ul role="menu" aria-label="Menu profil">
+                    <li role="none"><a role="menuitem" href="/profil">Mon profil</a></li>
+                    <li role="none"><a role="menuitem" href="/compte">Compte</a></li>
+                    <li role="none"><a role="menuitem" href="/deconnexion">Se déconnecter</a></li>
+                </ul>
+            </details>
+        </section>
+    </header>
+
+    <main id="main">
+
+        <section id="hero">
+            <figure>
+                <img src="images/hero-bg.jpg" alt="Affiche du film Inception" />
+                <figcaption>Inception (2010)</figcaption>
+            </figure>
+
+            <div class="hero-content">
+                <h1>Inception</h1>
+                <p>
+                    Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets
+                    découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.
+                </p>
+                <p class="meta">
+                    <span>Année : 2010</span> • <span>Durée : 2h28</span> • <span>Note : 4.5/5</span> •
+                    <span>Genres : Sci-Fi, Thriller</span>
+                </p>
+                <p class="actions">
+                    <a href="#lecture" class="btn">► Lecture</a>
+                    <a href="#plus-infos" class="btn">Plus d'infos</a>
+                    <a href="#ma-liste" class="btn">+ Ma Liste</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="tendances" aria-labelledby="tendances-title">
+            <h2 id="tendances-title">Tendances actuelles</h2>
+            <nav aria-label="Navigation section Tendances">
+                <a href="#tendances">Début</a> • <a href="#recommandes">Section suivante</a>
+            </nav>
+
+            <div class="grid">
+                <article>
+                    <a href="#">
+                        <img src="images/films/dark-knight.jpg" alt="Affiche du film The Dark Knight" />
+                        <h3>The Dark Knight</h3>
+                    </a>
+                    <p class="meta">2008 • 2h32 • 4.8/5 • Action, Crime, Drama</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/interstellar.jpg" alt="Affiche du film Interstellar" />
+                        <h3>Interstellar</h3>
+                    </a>
+                    <p class="meta">2014 • 2h49 • 4.7/5 • Sci-Fi, Drama</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/pulp-fiction.jpg" alt="Affiche du film Pulp Fiction" />
+                        <h3>Pulp Fiction</h3>
+                    </a>
+                    <p class="meta">1994 • 2h34 • 4.6/5 • Crime, Drama</p>
+                </article>
+            </div>
+            <p><a href="/tendances">Voir tout</a></p>
+        </section>
+
+        <section id="recommandes" aria-labelledby="reco-title">
+            <h2 id="reco-title">Recommandés pour vous</h2>
+            <nav aria-label="Navigation section Recommandés">
+                <a href="#tendances">Section précédente</a> • <a href="#nouveautes">Section suivante</a>
+            </nav>
+
+            <div class="grid">
+                <article>
+                    <a href="#">
+                        <img src="images/films/inception.jpg" alt="Affiche du film Inception" />
+                        <h3>Inception</h3>
+                    </a>
+                    <p class="meta">2010 • 2h28 • 4.5/5 • Sci-Fi, Thriller</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/matrix.jpg" alt="Affiche du film The Matrix" />
+                        <h3>The Matrix</h3>
+                    </a>
+                    <p class="meta">1999 • 2h16 • 4.5/5 • Action, Sci-Fi</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/forrest-gump.jpg" alt="Affiche du film Forrest Gump" />
+                        <h3>Forrest Gump</h3>
+                    </a>
+                    <p class="meta">1994 • 2h22 • 4.4/5 • Drama, Romance</p>
+                </article>
+            </div>
+            <p><a href="/recommandes">Voir tout</a></p>
+        </section>
+
+        <section id="nouveautes" aria-labelledby="news-title">
+            <h2 id="news-title">Nouveautés</h2>
+            <nav aria-label="Navigation section Nouveautés">
+                <a href="#recommandes">Section précédente</a> • <a href="#footer">Aller au pied de page</a>
+            </nav>
+
+            <div class="grid">
+                <article>
+                    <a href="#">
+                        <img src="images/films/interstellar.jpg" alt="Affiche du film Interstellar" />
+                        <h3>Interstellar</h3>
+                    </a>
+                    <p class="meta">2014 • 2h49 • 4.7/5 • Sci-Fi, Drama</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/dark-knight.jpg" alt="Affiche du film The Dark Knight" />
+                        <h3>The Dark Knight</h3>
+                    </a>
+                    <p class="meta">2008 • 2h32 • 4.8/5 • Action, Crime, Drama</p>
+                </article>
+
+                <article>
+                    <a href="#">
+                        <img src="images/films/inception.jpg" alt="Affiche du film Inception" />
+                        <h3>Inception</h3>
+                    </a>
+                    <p class="meta">2010 • 2h28 • 4.5/5 • Sci-Fi, Thriller</p>
+                </article>
+            </div>
+            <p><a href="/nouveautes">Voir tout</a></p>
+        </section>
+
+        <section id="ma-liste" aria-labelledby="liste-title">
+            <h2 id="liste-title">Ma Liste</h2>
+            <p>Ajoutez des films à votre liste pour les retrouver facilement.</p>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <nav aria-label="Liens utiles">
+            <ul>
+                <li><a href="/aide">Aide</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/mentions-legales">Mentions légales</a></li>
+                <li><a href="/conditions">Conditions d'utilisation</a></li>
+            </ul>
+        </nav>
+
+        <form action="/inscription" method="post">
+            <label for="email-news">S’inscrire à la newsletter</label>
+            <input id="email-news" name="email" type="email" placeholder="email@exemple.com" required />
+            <button type="submit">S’inscrire</button>
+        </form>
+
+        <p>Suivez-nous :
+            <a href="#" aria-label="Instagram">Instagram</a> •
+            <a href="#" aria-label="X/Twitter">X</a> •
+            <a href="#" aria-label="YouTube">YouTube</a>
+        </p>
+        <p>&copy; 2025 StreamFlix. Tous droits réservés.</p>
+    </footer>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
